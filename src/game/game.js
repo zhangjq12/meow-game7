@@ -2,6 +2,7 @@ import Phaser from "phaser";
 import Scene1 from "./scene/scene1";
 import Scene2 from "./scene/scene2";
 import Scene3 from "./scene/scene3_pong_v4_serve_rules";
+import Scene4 from "./scene/scene4_road_crossing";
 
 // export const gameConfig = {
 //   type: Phaser.AUTO,
@@ -50,7 +51,7 @@ export const gameConfig = {
       debug: false,
     },
   },
-  scene: [Scene3],
+  scene: [Scene4],
 };
 
 export const globalVariables = {
